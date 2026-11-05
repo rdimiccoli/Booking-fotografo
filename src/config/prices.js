@@ -6,7 +6,7 @@
 // Cosi' il prezzo che il cliente legge nel preventivo e quello che trova qui
 // restano sempre gli stessi.
 //
-// Generato il 01/10/2026
+// Generato il 05/11/2026
 
 export const SOLUTIONS = {
   'Primo Compleanno': [
@@ -38,11 +38,11 @@ export const SOLUTIONS = {
       desc: "Servizio fotografico dell'intera giornata, dalla vestizione al ristorante" },
   ],
   '18° Compleanno': [
-    { id: '18-1', label: 'Soluzione 1 — Reportage completo', price: 250,
+    { id: '18-1', label: 'Soluzione 1 — Reportage completo', price: 270,
       desc: 'Servizio fotografico della festa' },
     { id: '18-2', label: 'Soluzione 2 — Shooting + festa', price: 380,
       desc: 'Shooting fotografico pre o post festa' },
-    { id: '18-3', label: 'Soluzione 3 — Fino al primo ballo', price: 190,
+    { id: '18-3', label: 'Soluzione 3 — Fino al primo ballo', price: 200,
       desc: "Servizio fotografico dall'inizio della festa alla prima pausa ballo" },
     { id: '18-4', label: 'Soluzione 4 — Essenziale', price: 90,
       desc: 'Servizio fotografico del solo momento torta' },
@@ -122,13 +122,13 @@ export const EXTRAS = {
     { id: 'cres-pol-20-custom', label: 'Polaroid solo momento torta su cartoncino personalizzato — fino a 20 stampe', price: 120 },
   ],
   '18° Compleanno': [
-    { id: '18-book', label: 'Fotolibro 25×25 cm', price: 150, type: 'book' },
+    { id: '18-book', label: 'Fotolibro 25×25 cm', price: 170, type: 'book' },
     { id: '18-card-l', label: 'Cartoncino ricordo 15×22 cm — consegna differita', price: 2, unit: true },
     { id: '18-card-l-sal', label: 'Cartoncino ricordo 15×22 cm — consegna in sala', price: 3, surcharge: 50, unit: true },
     { id: '18-card-s', label: 'Cartoncino ricordo 10×15 cm — consegna differita', price: 1.5, unit: true },
     { id: '18-card-s-sal', label: 'Cartoncino ricordo 10×15 cm — consegna in sala', price: 2, surcharge: 40, unit: true },
-    { id: '18-pol-100', label: 'Polaroid aggiuntive — fino a 100 stampe', price: 150 },
-    { id: '18-pol-20', label: 'Polaroid solo momento torta — fino a 20 stampe', price: 70 },
+    { id: '18-pol-100', label: 'Polaroid aggiuntive — fino a 130 stampe', price: 170 },
+    { id: '18-pol-20', label: 'Polaroid solo momento torta — fino a 50 stampe', price: 90 },
   ],
   'Laurea': [
     { id: 'laurea-book', label: 'Fotolibro 25×25 cm', price: 190, type: 'book' },
