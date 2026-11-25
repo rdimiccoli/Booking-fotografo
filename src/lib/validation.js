@@ -111,6 +111,13 @@ export function validateForm(formData) {
     errors.tipoEvento = 'Seleziona un tipo di evento';
   }
 
+  // Soluzione: il campo aveva l'asterisco ma nessuno lo controllava, e il
+  // 18 novembre e' arrivata una comunione senza sapere quale servizio
+  // volesse la cliente. Ogni evento del menu ha almeno una soluzione.
+  if (formData.tipoEvento && !formData.soluzione?.trim()) {
+    errors.soluzione = 'Scegli una soluzione';
+  }
+
   // Nome del festeggiato: obbligatorio tranne che per le richieste generiche
   if (formData.tipoEvento && formData.tipoEvento !== 'Altro') {
     const festeggiato = formData.nomeFesteggiato?.trim();

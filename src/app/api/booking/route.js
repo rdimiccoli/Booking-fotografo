@@ -22,7 +22,9 @@ export async function POST(request) {
 
     // Validazione campi obbligatori
     // Per la sola seduta di laurea il luogo non serve: si svolge in facolta'
-    const obbligatori = ['nome', 'cognome', 'telefono', 'tipoEvento', 'dataEvento']
+    // La soluzione anche qui, non solo nel modulo: senza, la prenotazione
+    // arriva e non si sa quale servizio vuole il cliente.
+    const obbligatori = ['nome', 'cognome', 'telefono', 'tipoEvento', 'soluzione', 'dataEvento']
     if (tipoEvento !== 'Laurea — Seduta') obbligatori.push('luogo')
 
     const mancanti = obbligatori.filter(campo => !body[campo])

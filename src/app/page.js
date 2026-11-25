@@ -544,6 +544,7 @@ export default function Home() {
                 onChange={handleChange}
                 disabled={!form.tipoEvento}
                 className={erroriForm.soluzione ? styles.inputError : styles.select}
+                aria-invalid={!!erroriForm.soluzione}
               >
                 <option value="">
                   {form.tipoEvento ? 'Seleziona la soluzione' : 'Scegli prima il tipo di evento'}
@@ -552,6 +553,9 @@ export default function Home() {
                   <option key={s.id} value={s.id}>{s.label}</option>
                 ))}
               </select>
+              {erroriForm.soluzione && (
+                <span className={styles.errorText}>{erroriForm.soluzione}</span>
+              )}
               {!form.tipoEvento && (
                 <span className={styles.hint}>Seleziona prima il tipo di evento</span>
               )}

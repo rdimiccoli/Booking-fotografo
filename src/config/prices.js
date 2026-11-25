@@ -6,7 +6,7 @@
 // Cosi' il prezzo che il cliente legge nel preventivo e quello che trova qui
 // restano sempre gli stessi.
 //
-// Generato il 05/11/2026
+// Generato il 25/11/2026
 
 export const SOLUTIONS = {
   'Primo Compleanno': [
@@ -26,10 +26,10 @@ export const SOLUTIONS = {
       desc: "Servizio fotografico dell'intera giornata" },
   ],
   'Comunione': [
-    { id: 'comm-1', label: 'Soluzione 1 — Celebrazione + ritratti', price: 200,
-      desc: 'Servizio fotografico in chiesa e ritratti dopo la celebrazione' },
-    { id: 'comm-2', label: 'Soluzione 2 — Giornata completa', price: 320,
-      desc: "Servizio fotografico dell'intera giornata, dalla vestizione al ristorante" },
+    { id: 'comm-1', label: 'Soluzione 1 — Casa e sala', price: 380,
+      desc: 'Servizio fotografico a casa e in sala' },
+    { id: 'comm-2', label: 'Soluzione 2 — Solo sala', price: 300,
+      desc: 'Servizio fotografico in sala dopo la messa' },
   ],
   'Cresima': [
     { id: 'cres-1', label: 'Soluzione 1 — Celebrazione + ritratti', price: 220,
@@ -56,7 +56,7 @@ export const SOLUTIONS = {
       desc: 'Servizio fotografico della festa' },
     { id: 'laurea-festa-2', label: 'Soluzione 2 — Fino al primo ballo', price: 180,
       desc: "Servizio fotografico dall'inizio della festa al primo ballo" },
-    { id: 'laurea-festa-3', label: 'Soluzione 3 — Essenziale', price: 80,
+    { id: 'laurea-festa-3', label: 'Soluzione 3 — Essenziale', price: 100,
       desc: 'Servizio fotografico del solo momento torta' },
   ],
   '25° Anniversario di Matrimonio': [
@@ -102,14 +102,8 @@ export const EXTRAS = {
     { id: 'bat-pol-20-custom', label: 'Polaroid solo momento torta su cartoncino personalizzato — fino a 20 stampe', price: 120 },
   ],
   'Comunione': [
-    { id: 'comm-book', label: 'Fotolibro 30×30 cm', price: 160, type: 'book' },
-    { id: 'comm-card-l', label: 'Cartoncino ricordo 15×22 cm — consegna differita', price: 2, unit: true },
-    { id: 'comm-card-l-sal', label: 'Cartoncino ricordo 15×22 cm — consegna in sala', price: 3, surcharge: 50, unit: true },
-    { id: 'comm-card-s', label: 'Cartoncino ricordo 10×15 cm — consegna differita', price: 1.5, unit: true },
-    { id: 'comm-card-s-sal', label: 'Cartoncino ricordo 10×15 cm — consegna in sala', price: 2, surcharge: 40, unit: true },
-    { id: 'comm-pol-100', label: 'Polaroid aggiuntive — fino a 100 stampe', price: 150 },
-    { id: 'comm-pol-20', label: 'Polaroid solo momento torta — fino a 20 stampe', price: 80 },
-    { id: 'comm-pol-20-custom', label: 'Polaroid solo momento torta su cartoncino personalizzato — fino a 20 stampe', price: 120 },
+    { id: 'comm-book', label: 'Fotolibro 25×25 cm', price: 180, type: 'book' },
+    { id: 'comm-pol-20', label: 'Polaroid solo momento torta — fino a 30 stampe', price: 90 },
   ],
   'Cresima': [
     { id: 'cres-book', label: 'Fotolibro 30×30 cm', price: 170, type: 'book' },
