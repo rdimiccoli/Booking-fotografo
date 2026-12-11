@@ -6,7 +6,7 @@
 // Cosi' il prezzo che il cliente legge nel preventivo e quello che trova qui
 // restano sempre gli stessi.
 //
-// Generato il 25/11/2026
+// Generato il 11/12/2026
 
 export const SOLUTIONS = {
   'Primo Compleanno': [
@@ -18,11 +18,11 @@ export const SOLUTIONS = {
       desc: 'Servizio fotografico del solo momento torta' },
   ],
   'Battesimo': [
-    { id: 'bat-1', label: 'Soluzione 1 — Solo celebrazione', price: 100,
+    { id: 'bat-1', label: 'Soluzione 1 — Solo celebrazione', price: 120,
       desc: 'Servizio fotografico in chiesa' },
-    { id: 'bat-2', label: 'Soluzione 2 — Messa e ristorante', price: 240,
+    { id: 'bat-2', label: 'Soluzione 2 — Messa e ristorante', price: 260,
       desc: 'Servizio fotografico in chiesa ed al ristorante' },
-    { id: 'bat-3', label: 'Soluzione 3 — Giornata completa', price: 350,
+    { id: 'bat-3', label: 'Soluzione 3 — Giornata completa', price: 390,
       desc: "Servizio fotografico dell'intera giornata" },
   ],
   'Comunione': [
