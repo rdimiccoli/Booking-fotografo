@@ -6,7 +6,7 @@
 // Cosi' il prezzo che il cliente legge nel preventivo e quello che trova qui
 // restano sempre gli stessi.
 //
-// Generato il 11/12/2026
+// Generato il 15/12/2026
 
 export const SOLUTIONS = {
   'Primo Compleanno': [
@@ -62,9 +62,9 @@ export const SOLUTIONS = {
   '25° Anniversario di Matrimonio': [
     { id: 'ann25-1', label: 'Soluzione 1 — Solo celebrazione', price: 120,
       desc: 'Servizio fotografico durante la celebrazione della messa' },
-    { id: 'ann25-2', label: 'Soluzione 2 — Messa e ristorante', price: 280,
+    { id: 'ann25-2', label: 'Soluzione 2 — Messa e ristorante', price: 300,
       desc: 'Servizio fotografico della messa e scatti al ristorante' },
-    { id: 'ann25-3', label: 'Soluzione 3 — Giornata completa', price: 360,
+    { id: 'ann25-3', label: 'Soluzione 3 — Giornata completa', price: 390,
       desc: 'Servizio fotografico a casa, durante la messa e scatti al ristorante' },
   ],
   '50° Anniversario di Matrimonio': [
